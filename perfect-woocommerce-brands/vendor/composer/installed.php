@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'quadlayers/perfect-woocommerce-brands',
-        'pretty_version' => 'v3.6.16',
-        'version' => '3.6.16.0',
-        'reference' => 'bdd070b1867ac7f5144be0e9f1c78a4ed484f178',
+        'pretty_version' => 'v3.6.17',
+        'version' => '3.6.17.0',
+        'reference' => '960a38395d4b64c9ef7e30e6508e6ea352ac618a',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -65,9 +65,9 @@
             'dev_requirement' => false,
         ),
         'quadlayers/perfect-woocommerce-brands' => array(
-            'pretty_version' => 'v3.6.16',
-            'version' => '3.6.16.0',
-            'reference' => 'bdd070b1867ac7f5144be0e9f1c78a4ed484f178',
+            'pretty_version' => 'v3.6.17',
+            'version' => '3.6.17.0',
+            'reference' => '960a38395d4b64c9ef7e30e6508e6ea352ac618a',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
